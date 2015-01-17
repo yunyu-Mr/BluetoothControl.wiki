@@ -19,6 +19,7 @@ http://dl.google.com/android/adt/adt-bundle-linux-x86_64-20140702.zip
 `74.125.113.121 developer.android.com`  
 `203.208.46.146 dl.google.com`  
 `203.208.46.146 dl-ssl.google.com`  
+
 2. 在~/.android中新建androidtool.cfg  
 加入`sdkman.force.http=true`
 
