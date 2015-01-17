@@ -27,5 +27,5 @@ http://dl.google.com/android/adt/adt-bundle-linux-x86_64-20140702.zip
 修改eclipse.ini文件  
 最后一行添加  
 `-Dorg.eclipse.swt.browser.DefaultType=mozilla`  
-然后启动就ok了   
+注意，要在终端启动`./eclipse`
 
